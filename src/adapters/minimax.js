@@ -50,9 +50,9 @@ function createMiniMaxAdapter({
       output_format: 'hex',
       voice_setting: {
         voice_id: voiceId,
-        speed: 1,
+        speed: 0.9,
         vol: 1,
-        pitch: 0
+        pitch: -3
       },
       audio_setting: {
         format: 'wav',
