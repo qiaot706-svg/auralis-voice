@@ -50,7 +50,7 @@ function createMiniMaxAdapter({
       output_format: 'hex',
       voice_setting: {
         voice_id: voiceId,
-        speed: 1.05,
+        speed: 1,
         vol: 1,
         pitch: 0
       },
@@ -59,7 +59,7 @@ function createMiniMaxAdapter({
         sample_rate: 16000,
         channel: 1
       },
-      language_boost: 'auto'
+      language_boost: 'Chinese'
     });
 
     const controller = new AbortController();
